@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 367" width="800" height="367" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .bg{fill:#e6f7f8}
+      .frame{filter:url(#shadow)}
+    </style>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0ea5a6" flood-opacity=".15"/>
+    </filter>
+  </defs>
+  <rect class="bg" x="0" y="0" width="800" height="367" rx="16"/>
+  <image class="frame" href="https://cdn.builder.io/api/v1/image/assets%2Fad1ab71d5ebe4a80ab7392c8b618d988%2Fa44abccfd37d4ad1ac9a6ab2f861f3de?format=webp&width=800" x="0" y="0" width="800" height="367" preserveAspectRatio="xMidYMid slice"/>
+</svg>
